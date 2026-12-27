@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lazare Komenan Sinan | TECH INNOVATION CI</title>
+<meta name="description" content="Lazare Komenan Sinan, étudiant en BTS IDA à Bouaké : informatique et développement d’applications.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="#accueil"><img src="logo.webp" alt="TECH INNOVATION CI"></a>
+<nav><a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#services">Services</a><a href="#projets">Projets</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Me contacter</a></header>
+<main>
+<section id="accueil"><div><span class="tag">Bonjour, je suis</span>
+<h1>LAZARE <em>KOMENAN SINAN</em></h1><h2>Étudiant en BTS IDA <i>Informatique et développement d’applications</i></h2>
+<p class="quote">« Je transforme vos idées<br>en <em>solutions numériques</em> »</p>
+<a class="btn" href="#projets">🚀 Découvrir mon travail</a>
+<button class="btn ghost" id="voir">Consulter mon CV</button></div>
+<figure><img src="lazare.webp" alt="Lazare Komenan Sinan"></figure></section>
+<section id="services" class="box"><div><h2>Mes <em>Services</em></h2><p>Des solutions innovantes pour vos besoins numériques.</p></div><ul><li><b>&lt;/&gt;</b>Développement Web &amp; Mobile</li><li><b>AI</b>Intelligence Artificielle</li><li><b>🛒</b>Boutique Digitale</li><li><b>🎓</b>Formation &amp; Conseil</li><li><b>⚙️</b>Solutions Numériques</li></ul></section>
+<div class="two"><section id="apropos" class="box"><h2>À propos de moi</h2>
+<p>Étudiant en préparation du BTS Informatique, option IDA (Informatique, Développeur d’Applications), avec des connaissances en développement web et deux projets informatiques réalisés dans un cadre personnel. Intéressé par les missions numériques, le traitement de données et les projets liés à l’intelligence artificielle. Sérieux, motivé et désireux de développer ses compétences.</p><h3>Formation</h3><p>BTS Informatique, option IDA : en cours<br>Baccalauréat : obtenu<br>BEPC : obtenu</p><h3>Langues</h3><p>Français : langue de communication principale<br>Anglais : notions de base</p><h3>Centres d’intérêt professionnels</h3><p>Développement informatique, technologies numériques, intelligence artificielle et apprentissage continu.</p></section>
+<section class="box"><h2>Mes compétences</h2><h3>Développement web</h3><p>HTML, CSS et PHP</p><h3>Programmation en apprentissage</h3><p>Python et langage C</p><h3>Compétences numériques</h3><p>Utilisation d’un ordinateur, navigation Internet, apprentissage d’outils numériques et suivi de consignes</p></section></div>
+<div class="two"><section id="projets" class="box"><h2>Mes projets personnels</h2><div class="cards"><article><b>🎓</b><h3>Site web destiné aux étudiants de mon école</h3><p>Projet de création d’un espace web destiné aux étudiants de l’établissement, avec une attention portée à la présentation et à l’accès aux informations.</p></article><article><b>🏪</b><h3>BizGest, application de gestion</h3><p>Projet d’application de gestion destiné aux petits commerçants. Participation à la conception et au développement de l’interface et des fonctionnalités web.</p></article></div></section>
+<section id="contact" class="box"><h2>Me contacter</h2><p>Une question ? Un projet ? Écrivez-moi !</p>
+<p>📞 <a href="tel:+2250706324477">+225 07 06 32 44 77</a><br>✉️ <a href="mailto:sinanlazare016@gmail.com">sinanlazare016@gmail.com</a><br>📍 Bouaké, Côte d’Ivoire</p>
+<form id="f"><input name="nom" placeholder="Votre nom" aria-label="Votre nom" required><input name="email" type="email" placeholder="Votre email" aria-label="Votre email" required><textarea name="msg" rows="3" placeholder="Votre message" aria-label="Votre message" required></textarea><button class="btn">Envoyer par WhatsApp</button></form></section></div>
+</main>
+<footer><strong>TECH INNOVATION CI</strong><span>Innover • Apprendre • Réussir</span><a href="https://wa.me/2250706324477">WhatsApp</a><small>© 2026 Tous droits réservés</small></footer>
+<script>
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);
+location.href='https://wa.me/2250706324477?text='+encodeURIComponent(`Bonjour, je suis ${d.get('nom')} (${d.get('email')}).\n${d.get('msg')}`)});
+</script><dialog id="cv" aria-label="Mon CV"><div class="bar"><a class="btn" href="cv.pdf" download="CV_Lazare_Komenan_Sinan.pdf">Télécharger le PDF</a><button class="btn ghost" id="fermer">Fermer</button></div><img src="cvp-1.png" alt="CV de Lazare Komenan Sinan, page 1"></dialog>
+<script>const cv=document.getElementById('cv');document.getElementById('voir').onclick=()=>cv.showModal();document.getElementById('fermer').onclick=()=>cv.close();</script>
+</body></html>
